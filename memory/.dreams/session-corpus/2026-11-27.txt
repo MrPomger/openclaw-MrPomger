@@ -1,0 +1,19 @@
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L2] User: Wake up, my friend!
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L18] User: openclaw status
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L24] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L28] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L32] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L36] User: Automation "Proactive check (main)" failed Cause: unknown
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L42] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L48] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L52] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L56] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L60] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L66] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L70] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L76] Assistant: Automation "Proactive check (main)" did not start: ⚠️ Couldn't sign in to the AI service. Sign in again under Models in the OpenClaw app or run `openclaw configure`. Check automation history, resolve the cause, then run it again.
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L77] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L83] User: Hola, ¿estás funcionando?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L88] Assistant: ¡Sí, estoy funcionando! Soy tu nuevo asistente. ¿Cómo te gustaría llamarme?
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L90] User: ⚠️ Automation "Proactive check (main)" was auto-disabled after 10 consecutive run failures. Cause: unknown Fix the underlying cause, then run `openclaw automations enable 603f9c31-9d41-49a4-8b73-38b1b5a2576c` to re-enable it.
+[main/sessions/main/5fa5db24-9c1e-45ca-bad4-f2d3d93fd6a2#L111] Assistant: Encontré la causa: las ejecuciones fallaban porque la automatización no tenía registrada una cuenta de inferencia para el modelo activo. Un intento anterior también reportó un problema de inicio de sesión. Además, la entrega al propietario no tiene una ruta configurada
